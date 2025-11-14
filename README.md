@@ -10,7 +10,7 @@ Sobrevivência baseada em tempo real
 ✔️ Criação de personagem
 Escolha entre:
 Espada
-Lanca
+Lança
 Soco
 ✔️ Sistema de Itens
 Tipos disponíveis:
